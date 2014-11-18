@@ -16,7 +16,7 @@ Are you interested?  Please let me know ASAP and let me know whether or not you'
 
 What questions can I answer for you?
 
-Thanks!
-Nathen Harvey
-@nathenharvey
+Thanks!  
+Nathen Harvey  
+@nathenharvey  
 @devopsdaysdc
