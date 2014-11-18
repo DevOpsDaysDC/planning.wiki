@@ -6,7 +6,7 @@ Welcome to the planning wiki!
   * [wiki](https://github.com/DevOpsDaysDC/planning/wiki)
   * [issues](https://github.com/DevOpsDaysDC/planning/issues) also listed on a [waffle board](https://waffle.io/DevOpsDaysDC/planning)
 * Meet on a regular basis somewhere that's metro-rail accessible or via Hangout or similar
-* [Location Selection](location_selection)
+* [Location Selection](Location-Selection)
 
 ## Agendas
 
