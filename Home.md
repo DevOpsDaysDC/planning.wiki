@@ -1,7 +1,15 @@
 Welcome to the planning wiki!
 
+## Pages
+
+* [Target Date](conference_dates)
+* [Location](location)
+* [Content](content)
+* [Roles](roles)
+* [Sponsorship](sponsorship)
+
 ## Logistics
-* [@devopsdaysdc](http://twitter.com/devopsdaysdc) 
+* [@devopsdaysdc](http://twitter.com/devopsdaysdc)
 * [https://github.com/DevOpsDaysDC/planning](https://github.com/DevOpsDaysDC/planning)
   * [wiki](https://github.com/DevOpsDaysDC/planning/wiki)
   * [issues](https://github.com/DevOpsDaysDC/planning/issues) also listed on a [waffle board](https://waffle.io/DevOpsDaysDC/planning)
@@ -10,6 +18,7 @@ Welcome to the planning wiki!
 
 ## Agendas
 
+* [2014-12-09](2014-12-09-agenda)
 * [2014-11-18](2014-11-18-agenda)
 
 ## Invitations
