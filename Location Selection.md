@@ -4,6 +4,7 @@
 * Metro Rail accessible
 * Good accessibility features
 * Avoid Hotels
+* Hotel nearby for room block
 * Wifi
 
 ## Spaces Ideas
@@ -12,7 +13,9 @@
 * Reagan Center
 * George Mason
 * GW
-* Wholly Mammoth Theatre
+* Wooley Mammoth Theatre
 * Newseum
 * AARP
 * Washington Post
+* MITRE (where Software Supply Chain Assurance Forum is held)
+* Government Agency auditoriums (like the USPTO) 
