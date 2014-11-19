@@ -1,0 +1,14 @@
+# Roles
+
+* Conference Co-chairs - Nathen &
+* Talk Proposals & Speaker Coordinator -
+* Ignite Proposals & Facilitator -
+* Website Updates -
+* Sponsors -
+* Registration, invoicing, etc. -
+* Venue & Catering -
+* Hotel Block -
+* T-Shirts, stickers, and signage -
+* Evening Event -
+
+We also need on-site volunteers, etc.  This is a significant commitment.  
