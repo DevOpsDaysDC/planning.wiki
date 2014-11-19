@@ -16,7 +16,7 @@ Welcome to the planning wiki!
 * Meet on a regular basis somewhere that's metro-rail accessible or via Hangout or similar
 * [Location Selection](Location-Selection)
 
-## Agendas
+## Agendas & Notes
 
 * [2014-12-09](2014-12-09-agenda)
 * [2014-11-18](2014-11-18-agenda)
