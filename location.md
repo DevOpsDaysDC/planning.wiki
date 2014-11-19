@@ -6,15 +6,21 @@
 * Space for sponsors
 * Space for breakfast and lunch
 * Preferably in the District, must be metro rail accessible
+* Good accessibility features
 * Good wifi
 * Hotel and location for an evening event within walking distance
 
 # Potential Locations
 
-@admaleff took some good notes that can be added here ;)
-
 * Universities
-* Goverment Buildings
-* USPTO?
+* Woolly Mammoth Theatre
+* World Bank
+* USPTO
+* Reagan Center
+* George Mason
+* GW
 * Newseum
-* Wolly Mammoth Theatre
+* AARP
+* Washington Post
+* MITRE (where Software Supply Chain Assurance Forum is held)
+* Government Agency auditoriums (like the USPTO)
