@@ -53,7 +53,7 @@
   1. May 11
   1. May 18
   1. June 1 (HP Discover)
-  1. June 8 (Cisco Live)
+  1. June 8 (Cisco Live, DevOps Summit NYC)
   1. June 22 (Red Hat Summit, Open Source Bridge)
   1. July 13
   1. July 20 (OSCON)
