@@ -25,6 +25,7 @@
   * RubyNation - June ?
   * HP Discover - June 2-4
   * Cisco Live - June 7-11 (San Diego)
+  * DevOps Summit & International Cloud Expo - June 9-11 (NYC)
   * GiantConf - June 14 - 17 (Charleston, NC)
   * Monitorama - Week of June 15
   * Red Hat Summit - June 23 - 26 (Boston)
