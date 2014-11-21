@@ -13,8 +13,8 @@
 # Potential Locations
 
 * Universities
-** George Mason
-** GW
+  * George Mason
+  * GW
 * Woolly Mammoth Theatre
 * World Bank
 * USPTO
