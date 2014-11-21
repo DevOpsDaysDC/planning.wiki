@@ -13,14 +13,15 @@
 # Potential Locations
 
 * Universities
+** George Mason
+** GW
 * Woolly Mammoth Theatre
 * World Bank
 * USPTO
-* Reagan Center
-* George Mason
-* GW
-* Newseum
+* [Reagan Center](http://www.itcdc.com/Hosting-an-Event/Event-Spaces.aspx)
+* [Newseum](http://www.newseum.org/host-an-event/rental-spaces/)
 * AARP
-* Washington Post
+* [Washington Post](http://www.washingtonpostconferencecenter.com/)
+* [FHI 360 Conference Center](http://www.fhi360conferencecenter.org/) - 1825 Connecticut Avenue NW
 * MITRE (where Software Supply Chain Assurance Forum is held)
 * Government Agency auditoriums (like the USPTO)
