@@ -14,7 +14,7 @@
 
   * ChefConf - March 31 - April 2 (Santa Clara)
   * PyCon - April 8-16 (Montreal)
-  * RSA - April 20 - 24
+  * [RSA](http://www.rsaconference.com/events/us15/) - April 20 - 24
   * Act-IAC - Management of Change - May - 17-19
   * Great Wide Open - April 15-17 (Atlanta)
   * PowerShell Summit - April 20-22 (Raleigh)
@@ -22,7 +22,7 @@
   * GalaxZ - May 4-7 (Austin)
   * Velocity - May 27-29 - (Santa Clara)
   * AWS Public Sector Conference - June?
-  * RubyNation - June ?
+  * [Ruby Nation](http://www.rubynation.org/) - June ?
   * HP Discover - June 2-4
   * Cisco Live - June 7-11 (San Diego)
   * DevOps Summit & International Cloud Expo - June 9-11 (NYC)
