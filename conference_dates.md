@@ -14,12 +14,13 @@
 
   * ChefConf - March 31 - April 2 (Santa Clara)
   * PyCon - April 8-16 (Montreal)
-  * [RSA](http://www.rsaconference.com/events/us15/) - April 20 - 24
-  * Act-IAC - Management of Change - May - 17-19
+  * Percona Live - April 13 - 17 (Santa Clara) 
   * Great Wide Open - April 15-17 (Atlanta)
   * PowerShell Summit - April 20-22 (Raleigh)
+  * [RSA](http://www.rsaconference.com/events/us15/) - April 20 - 24
   * Interop - April 27 - May 1 (Vegas)
   * GalaxZ - May 4-7 (Austin)
+  * Act-IAC - Management of Change - May - 17-19
   * Velocity - May 27-29 - (Santa Clara)
   * AWS Public Sector Conference - June?
   * [Ruby Nation](http://www.rubynation.org/) - June ?
@@ -27,17 +28,18 @@
   * Cisco Live - June 7-11 (San Diego)
   * DevOps Summit & International Cloud Expo - June 9-11 (NYC)
   * GiantConf - June 14 - 17 (Charleston, NC)
-  * Monitorama - Week of June 15
+  * Monitorama - June 15 - 17 (Portland) 
+  * PGCon - June 15 - 20 (Ottawa)
   * Red Hat Summit - June 23 - 26 (Boston)
   * Open Source Bridge - June 23 - 26 (Portland)
   * DevOpsDays Minneapolis - July 8-9
   * OSCON - July 20 - 24 (Portland)
   * VM World - August 30 - September 3 (San Francisco)
-  * Surge - September 23-25
-  * PostgresOpen - September
+  * Surge - September 23-25 (DC)
+  * PostgresOpen - September (Dallas) 
   * SpringOne2GX - ?? Sepetember?
   * Act-IAC - Executive Leadership Conference - October
-  * LISA - November 8-14
+  * LISA - November 8-14 (DC)
   * RE:Invent - probably November
   * GSA Expo
   * Next Gov
@@ -50,11 +52,11 @@
 
   1. April 27 (Interop)
   1. May 4 (GalaxZ)
-  1. May 11
+  1. May 11 (Mothers Day (10th)) 
   1. May 18
   1. June 1 (HP Discover)
   1. June 8 (Cisco Live, DevOps Summit NYC)
-  1. June 22 (Red Hat Summit, Open Source Bridge)
+  1. June 22 (Red Hat Summit, Open Source Bridge, Fathers Day (21st))
   1. July 13
   1. July 20 (OSCON)
   1. July 27
