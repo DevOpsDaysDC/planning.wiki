@@ -1,7 +1,7 @@
 # Roles
 
 * Conference Co-chairs - Nathen &
-* Talk Proposals & Speaker Coordinator - John
+* Talk Proposals & Speaker Coordinator - John Bellone
 * Ignite Proposals & Facilitator -
 * Website Updates -
 * Sponsors -
