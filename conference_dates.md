@@ -21,6 +21,7 @@
   * Interop - April 27 - May 1 (Vegas)
   * GalaxZ - May 4-7 (Austin)
   * Act-IAC - Management of Change - May - 17-19
+  * OpenStack Summit - May 18 - May 22 (Vancouver)
   * Velocity - May 27-29 - (Santa Clara)
   * AWS Public Sector Conference - June?
   * [Ruby Nation](http://www.rubynation.org/) - June ?
