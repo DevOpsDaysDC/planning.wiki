@@ -4,7 +4,7 @@
 *
 * Talk Proposals & Speaker Coordinator - John Bellone
 * Ignite Proposals & Facilitator - James Martin
-* Website Updates -
+* Website Updates - Mark Cornick
 * Sponsors -
 * Registration, invoicing, etc. -
 * Venue & Catering -
