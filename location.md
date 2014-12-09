@@ -15,6 +15,10 @@
 * Universities
   * George Mason
   * GW
+  * Georgetown
+  * AU
+  * Howard
+* [Artisphere](http://artisphere.com/)
 * Woolly Mammoth Theatre
 * World Bank
 * USPTO
