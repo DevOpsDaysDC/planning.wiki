@@ -5,7 +5,7 @@
 * Talk Proposals & Speaker Coordinator - John Bellone
 * Ignite Proposals & Facilitator - James Martin
 * Website Updates - Mark Cornick
-* Sponsors -
+* Sponsors - Jason Simpson
 * Registration, invoicing, etc. -
 * Venue & Catering - Mike DelNegro
 * Hotel Block -
