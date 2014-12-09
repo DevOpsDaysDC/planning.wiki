@@ -12,22 +12,24 @@
 
 # Potential Locations
 
+* USPTO - Mike & Nathen
+* AARP - Jake
+* World Bank - @gregelin checking out
+* George Mason - Greg
+* NRECA - Jeff
+* Arena Stage - Jeff
+* Convention Center - Sam
+
+
 * Universities
-  * George Mason
   * GW
-  * Georgetown
-  * AU
   * Howard
 * [Artisphere](http://artisphere.com/)
 * Woolly Mammoth Theatre
-* World Bank - @gregelin checking out
-* USPTO
 * [Reagan Center](http://www.itcdc.com/Hosting-an-Event/Event-Spaces.aspx)
 * [Newseum](http://www.newseum.org/host-an-event/rental-spaces/)
-* AARP
 * [Washington Post](http://www.washingtonpostconferencecenter.com/)
 * [FHI 360 Conference Center](http://www.fhi360conferencecenter.org/) - 1825 Connecticut Avenue NW
 * MITRE (where Software Supply Chain Assurance Forum is held)
 * Government Agency auditoriums (like the USPTO)
 * Capitol Visitor Center
-* NRCA
