@@ -9,7 +9,7 @@
 * Registration, invoicing, etc. -
 * Venue & Catering - Mike DelNegro
 * Hotel Block -
-* T-Shirts, stickers, and signage -
+* T-Shirts, stickers, and signage - Tom Robison
 * Evening Event -
 
 We also need on-site volunteers, etc.  This is a significant commitment.  
