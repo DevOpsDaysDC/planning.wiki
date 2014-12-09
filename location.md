@@ -20,7 +20,7 @@
   * Howard
 * [Artisphere](http://artisphere.com/)
 * Woolly Mammoth Theatre
-* World Bank
+* World Bank - @gregelin checking out
 * USPTO
 * [Reagan Center](http://www.itcdc.com/Hosting-an-Event/Event-Spaces.aspx)
 * [Newseum](http://www.newseum.org/host-an-event/rental-spaces/)
