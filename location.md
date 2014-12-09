@@ -29,3 +29,4 @@
 * [FHI 360 Conference Center](http://www.fhi360conferencecenter.org/) - 1825 Connecticut Avenue NW
 * MITRE (where Software Supply Chain Assurance Forum is held)
 * Government Agency auditoriums (like the USPTO)
+* Capitol Visitor Center
