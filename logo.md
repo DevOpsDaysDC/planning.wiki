@@ -1,2 +1,2 @@
 # Draft DevOpsDC Logos
-![DevOpsDC Draft Logos #1-3](https://lh5.googleusercontent.com/WJCaob_8GW4tT0jIJ4iXvdG0RgmCIBDzWxPw9aPc6jM__zYB7pwBBHfzJPqVx2r4rmmh_eDccE8P0ocL9GnfvLTve0RlSrlc=w2560-h1230)
+![DevOpsDC Draft Logos #1-3](https://lh5.googleusercontent.com/kbSzvf_9AN73VqGhtBY28ZxzPHYFatkQ2x11pDSgW3PIepzarL49TEA9HG14iisCcMP1el9DX4XXQjVBrsm9e90rHg=w2560-h1318)
