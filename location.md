@@ -9,6 +9,7 @@
 * Good accessibility features
 * Good wifi
 * Hotel and location for an evening event within walking distance
+* We greatly prefer to have the location locked down by no later than the end of January '15
 
 # Potential Locations
 
