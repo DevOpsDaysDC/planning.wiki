@@ -6,7 +6,7 @@
 * Ignite Proposals & Facilitator - James Martin
 * Website Updates - Mark Cornick
 * Sponsors - Jason Simpson
-* Registration, invoicing, etc. -
+* Registration, invoicing, etc. - Greg Elin
 * Venue & Catering - Mike DelNegro
 * Hotel Block -
 * T-Shirts, stickers, and signage - Tom Robison + CustomInk
