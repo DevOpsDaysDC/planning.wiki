@@ -7,7 +7,7 @@
 * Website Updates - Mark Cornick
 * Sponsors -
 * Registration, invoicing, etc. -
-* Venue & Catering -
+* Venue & Catering - Mike DelNegro
 * Hotel Block -
 * T-Shirts, stickers, and signage -
 * Evening Event -
