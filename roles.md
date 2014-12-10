@@ -2,7 +2,7 @@
 
 * Conference Co-chairs - Nathen &
 *
-* Talk Proposals & Speaker Coordinator - John Bellone
+* Talk Proposals & Speaker Coordinator - John Bellone and Robert Treat
 * Ignite Proposals & Facilitator - James Martin
 * Website Updates - Mark Cornick
 * Sponsors - Jason Simpson
