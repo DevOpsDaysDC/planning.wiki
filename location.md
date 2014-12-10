@@ -9,7 +9,9 @@
 * Preferably in the District, must be metro rail accessible
 * Good accessibility features
 * Good wifi
+* Prefer to avoid attendees having to go through security checkpoint
 * Hotel and location for an evening event within walking distance
+
 
 
 # Potential Locations
