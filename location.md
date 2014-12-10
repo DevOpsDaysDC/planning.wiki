@@ -1,6 +1,6 @@
 # Location Requirements
 
-* We greatly prefer to have the location locked down by no later than the end of January '15
+* We greatly prefer to have the location/date locked down by no later than the end of January '15
 * Room set theatre-style for the keynotes and ignite sessions
 * Room set in a large circle, large enough to hold all attendees (targeting 300-500)
 * 6-10 breakout rooms with space to accommodate all attendees during the open spaces.
