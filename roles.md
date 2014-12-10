@@ -11,5 +11,6 @@
 * Hotel Block -
 * T-Shirts, stickers, and signage - Tom Robison + CustomInk
 * Evening Event -
+* Treasurer - Ramez Mourad
 
 We also need on-site volunteers, etc.  This is a significant commitment.  

@@ -11,6 +11,9 @@
 * Good wifi
 * Prefer to avoid attendees having to go through security checkpoint
 * Hotel and location for an evening event within walking distance
+* Minimal security procedures for attendees
+* Not a hotel, because of cost
+* Prefer free or inexpensive location
 
 
 
@@ -18,11 +21,11 @@
 
 * USPTO - Mike & Nathen
 * AARP - Jake
-* World Bank - @gregelin checking out
+* World Bank - Gret
 * George Mason - Greg
 * NRECA - Jeff
 * Arena Stage - Jeff
-* Convention Center - Sam
+* DC Convention Center - Sam
 
 
 * Universities
