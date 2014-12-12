@@ -10,7 +10,7 @@
 * Venue & Catering - Mike DelNegro
 * Hotel Block -
 * T-Shirts, stickers, and signage - Tom Robison + CustomInk
-* Evening Event -
+* Evening Event - Michael Barbine 
 * Treasurer - Ramez Mourad
 
 We also need on-site volunteers, etc.  This is a significant commitment.  
