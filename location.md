@@ -20,8 +20,7 @@
 # Potential Locations
 
 * USPTO - Mike & Nathen
-* AARP - Jake
-* World Bank - Gret
+* World Bank - Greg
 * George Mason - Greg
 * NRECA - Jeff
 * Arena Stage - Jeff
