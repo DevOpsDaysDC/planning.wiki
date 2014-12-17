@@ -23,6 +23,7 @@
 * World Bank - Greg
 * George Mason - Greg
 * NRECA - Jeff
+  * NRECA can accommodate up to 500 guests if they take the walls down and make it one big room. They will not be able to have space for sponsors nor the 6-10 breakout areas. Using all 3 rooms goes for $300 per hour and they do charge for set up/ breakdown fee of $125 per day and $250 for AV per day.
 * Arena Stage - Jeff
 * DC Convention Center - Sam
 
