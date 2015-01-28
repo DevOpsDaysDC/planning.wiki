@@ -21,5 +21,7 @@ Alexandria, VA  22314
   * Break-out rooms
 * Location
   * Not in DC but easily accessible via metro rail
-  * ![USPTO Campus Map](http://www.uspto.gov/image/campus_map.jpg)
   * No security, completely open space
+
+
+![USPTO Campus Map](http://www.uspto.gov/image/campus_map.jpg)
