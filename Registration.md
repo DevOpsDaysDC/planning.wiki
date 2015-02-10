@@ -7,6 +7,7 @@
 # Registration services
 - Eventbrite (pro: familiar)
 - nvite (pro: built for mobile, modern)
+- busyconf - (pro: Nathen knows the owner, modern)
 
 # Timeline
 - Announce date of ticket sales by Feb 20
