@@ -1,0 +1,16 @@
+# Ticket types
+- 25% set aside to *.gov email addresses
+- 75% for public
+- Sell 300 initially
+- Total capacity 350
+
+# Registration services
+- Eventbrite (pro: familiar)
+- nvite (pro: built for mobile, modern)
+
+# Timeline
+- Announce date of ticket sales by Feb 20
+- Tickets go on sale on March 16
+
+# Ideas
+- Draft letter to get permission
