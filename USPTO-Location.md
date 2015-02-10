@@ -6,16 +6,21 @@ Madison Building
 600 Dulany St.
 Alexandria, VA  22314
 
+Available - June 11-12, 2015 - Thursday and Friday
+
+Up to 350 participants.  We might want to start with selling 300.
+
 * National Inventors Hall of Fame and Museum - possible location for an evening event?
   * Hours are Tuesday - Friday 11AM - 5PM
 * Public wifi 
   * 3.20 Mbps down / 4.36 Mbps up / 45 ms ping
   * **port 22 is blocked**
+  * Consider bringing in our own wifi?  What's the cost?
 * Sponsor Space
+  * Lower level lobby
 * Eating Space
-  * Main lobby of the building?
+  * half of one of the auditoriums
   * Lower level lobby?
-  * one side of the auditorium
 * Meeting Spaces
   * Keynotes and Opening / Closing Circle
   * Break-out rooms

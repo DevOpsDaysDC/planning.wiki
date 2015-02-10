@@ -2,7 +2,7 @@ Welcome to the planning wiki!
 
 ## Pages
 
-* [Target Date](conference_dates)
+* [Date](conference_dates)
 * [Location](location)
 * [Content](content)
 * [Roles](roles)
