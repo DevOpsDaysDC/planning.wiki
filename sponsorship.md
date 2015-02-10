@@ -1,19 +1,21 @@
 # Sponsorship
 ## Levels
 ### Silver 1,000 USD	
-### Gold 3,000 USD
-### Platinum 5,000 USD
-			
-- 2 included tickets (All Levels)	 	 	 
-- Logo on shared slide, rotating during breaks (All Levels)	 	 	 
-- Logo on DevOpsDays Washington, DC 2015 event website (All Levels)	 	 	 
-- Logo on all email communication (Gold, Platinum)	 	 	 
-- 1 minute pitch to full audience, including streaming audience	(Platinum) 	 	 
-- 2 additional tickets, 4 in total (Gold)	 	 	 
-- 4 additional tickets, 6 in total (Platinum)	 	 	 
-- Shared table for swag (Gold)	 	 	 
-- Booth/table space (Platinum)	 	 	 
+- 2 included tickets
+- Logo on shared slide, rotating during breaks
+- Logo on DevOpsDays Washington, DC 2015 event website
 
+### Gold 3,000 USD
+- All benefits of Silver sponsors
+- Logo on all email communication
+- 2 additional tickets, 4 in total
+- Shared table for swag
+
+### Platinum 5,000 USD
+- All benefits of Gold sponsors
+- 1 minute pitch to full audience, including streaming audience
+- 4 additional tickets, 6 in total
+- Booth/table space
 
 
 ## Target Companies
