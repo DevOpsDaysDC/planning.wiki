@@ -7,6 +7,7 @@ Welcome to the planning wiki!
 * [Content](content)
 * [Roles](roles)
 * [Sponsorship](sponsorship)
+* [Evening Event](eveningevent)
 
 ## Logistics
 * [@devopsdaysdc](http://twitter.com/devopsdaysdc)
