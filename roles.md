@@ -11,7 +11,7 @@
 * Volunteer Coordinator - Mike DelNegro and ??
 * Hotel Block -
 * T-Shirts, stickers, and signage - Tom Robison + CustomInk
-* Evening Event - Michael Barbine 
+* Evening Event - Michael Barbine @Bignerdlolz
 * Treasurer - Ramez Mourad
 
 We also need on-site volunteers, etc.  This is a significant commitment.  
