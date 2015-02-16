@@ -6,3 +6,4 @@
 - Ability to handle CFP, speaker info, and abstracts.
 - Organizer tools.
 - Ability to add custom content (e.g., “convince” content).
+- Mobile-friendly.
