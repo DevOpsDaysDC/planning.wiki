@@ -1,0 +1,8 @@
+- Pricing.
+- Onsite experience.
+- Integration w/ devopsdays.org.
+- Social features.
+- Ability to handle sponsorship.
+- Ability to handle CFP, speaker info, and abstracts.
+- Organizer tools.
+- Ability to add custom content (e.g., “convince” content).
