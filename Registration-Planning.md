@@ -6,7 +6,7 @@
     - Also handles speaker and abstract management.
     - Nathan used this for ChefConf2013.
     - MoDev also uses this.
-  - Jeff to get bench resources to evaluate.
+  - Jeff to get bench resources to [evaluate](Registration Provider Evaluation Factors).
   - Needs to be done and setup by 3/16.
 - Meet w/ Excella MarComm to get playbook from DCBADD event.
 - Setup event in registration provider.
@@ -44,13 +44,3 @@
 - Emails to registered attendees leading up to and following event.
 - Financials.
   - Excella can handle back-end AR/AP, if needed.
-
-# Registration Provider Evaluation Factors
-- Pricing.
-- Onsite experience.
-- Integration w/ devopsdays.org.
-- Social features.
-- Ability to handle sponsorship.
-- Ability to handle CFP, speaker info, and abstracts.
-- Organizer tools.
-- Ability to add custom content (e.g., “convince” content).
