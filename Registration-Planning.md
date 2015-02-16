@@ -1,8 +1,8 @@
 #Tasks
 - Select registration provider.
-  - Eventbrite
-  - nvite
-  - BusyConf
+  - [Eventbrite](https://www.eventbrite.com/)
+  - [nvite](http://nvite.com/)
+  - [BusyConf](http://busyconf.com/)
     - Also handles speaker and abstract management.
     - Nathan used this for ChefConf2013.
     - MoDev also uses this.
@@ -44,3 +44,4 @@
 - Emails to registered attendees leading up to and following event.
 - Financials.
   - Excella can handle back-end AR/AP, if needed.
+  - Talk w/ Ramez Mourad (DODDC Treasurer).
