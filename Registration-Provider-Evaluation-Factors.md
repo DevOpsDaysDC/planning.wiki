@@ -7,3 +7,5 @@
 - Organizer tools.
 - Ability to add custom content (e.g., “convince” content).
 - Mobile-friendly.
+- Ability to handle different blocks of tickets (e.g., .gov, everybody else).
+- Ability handle promo codes.
