@@ -8,6 +8,7 @@
     - MoDev also uses this.
   - Jeff to get bench resources to [evaluate](Registration Provider Evaluation Factors).
   - Needs to be done and setup by 3/16.
+  - **DECISION (2/17):** we're using BusyConf. 
 - Meet w/ Excella MarComm to get playbook from DCBADD event.
 - Setup event in registration provider.
 - Create onsite registration procedures.
@@ -18,7 +19,20 @@
     - Jeff’s networking group (cadre) — they host a lot of awesome events.
     - Nathen Harvey — ChefConf 2013.
     - Pete Erickson - MoDev.
+  - **DECISION (2/17):** Jeff will reach out to collect playbooks.
 - Identify onsite registration team.
+  - **ACTION (2/17)**: Greg will reach out to Mike DelNegro about onsite registration volunteers.
+
+# Ideas
+- Lottery tickets for prizes
+  - Could be sponsorship opportunity
+- During registration, ask people about doing open talks
+- Little labels you can put on your badge to identify you (dev, ops, management, fed, speaker, sponsor, DevOpsDays veteran, *)
+- FAQ in advance (what to bring, food, logistics, building pictures)
+- Is there a theme for our registration?
+- Could we integrate Twilio? Register with selfie
+- Computing resources and services from sponsors
+  - Pre-integrated DevOps environment
 
 # Questions
 - How do we handle USPTO registrations (30 tickets)?
@@ -29,6 +43,8 @@
   - Would be nice if .gov block were handled by registration provider. Make this a use case in evaluation.
 - What are we handing out to attendees when they show up onsite?
   - Coordination with sponsors for swag.
+- What kind of badges? Sticky? Lanyard?
+- How do we prepare people for handling the unknown?
 
 # Other Stuff
 - Setting up registration station onsite the day before.
