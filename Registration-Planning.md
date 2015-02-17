@@ -19,7 +19,7 @@
     - Jeff’s networking group (cadre) — they host a lot of awesome events.
     - Nathen Harvey — ChefConf 2013.
     - Pete Erickson - MoDev.
-  - **DECISION (2/17):** Jeff will reach out to collect playbooks.
+  - **ACTION (2/17):** Jeff will reach out to collect playbooks.
 - Identify onsite registration team.
   - **ACTION (2/17)**: Greg will reach out to Mike DelNegro about onsite registration volunteers.
 
