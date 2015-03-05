@@ -6,11 +6,11 @@ Lead: Mark Cornick (@markcornick)
 
 ## What's live on the site now
 
-* Welcome/front page - where, when, brief blurb
-* Location information - map, transit advice, link to USPTO's directions page
-* Sponsorship information - matrix of options, what we do and don't offer sponsors, etc.
-* Contact page - links to organizer sites/twitters, feed of DevOpsDaysDC twitter
-* Code of conduct - standard DevOpsDays "don't be a jerk" policy
+* [Welcome/front page](http://www.devopsdays.org/events/2015-washington-dc/) - where, when, brief blurb
+* [Location information](http://www.devopsdays.org/events/2015-washington-dc/location) - map, transit advice, link to USPTO's directions page
+* [Sponsorship information](http://www.devopsdays.org/events/2015-washington-dc/sponsor) - matrix of options, what we do and don't offer sponsors, etc.
+* [Contact page](http://www.devopsdays.org/events/2015-washington-dc/contact) - links to organizer sites/twitters, feed of DevOpsDaysDC twitter
+* [Code of conduct](http://www.devopsdays.org/events/2015-washington-dc/conduct) - standard DevOpsDays "don't be a jerk" policy
 
 ## What isn't there yet
 
