@@ -4,4 +4,5 @@ What are your ideas for a tagline?
 * Crossing the aisle, together.
 * Continuous learning on both sides of the aisle.
 * Dev and Ops, Public and Private, Constituents and Customers
+* We can do better than Congress!
 
