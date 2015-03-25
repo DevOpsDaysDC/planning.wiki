@@ -15,3 +15,13 @@ From Derek Weeks:  better to set a 1 - 3 word limit for the tagline to be effect
 * Continuous Improvement
 * Engage
 * Share
+
+From Robert Treat: not all devopsdays use a tag line, but the ones who do play off their location to make it memorable. I do agree we need to keep it short, but we want it to have local context.
+
+* bi-partisan engineering
+* break the gridlock 
+* hope and change 
+* for the people 
+* the opposite of congres 
+* engineering without politics
+
