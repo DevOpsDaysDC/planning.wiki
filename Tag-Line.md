@@ -22,6 +22,7 @@ From Robert Treat: not all devopsdays use a tag line, but the ones who do play o
 * break the gridlock 
 * hope and change 
 * for the people 
-* the opposite of congres 
+* the opposite of congress
 * engineering without politics
+* be the change
 
