@@ -20,3 +20,5 @@
 
 ## Target Companies
 
+- Artifactory
+- Jenkins / Cloudbees
