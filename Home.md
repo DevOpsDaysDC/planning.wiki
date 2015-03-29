@@ -8,6 +8,8 @@ Welcome to the planning wiki!
 * [Roles](roles)
 * [Sponsorship](sponsorship)
 * [Evening Event](evening-event)
+* [Hotel Block](Hotel Block)
+
 
 ## Logistics
 * [@devopsdaysdc](http://twitter.com/devopsdaysdc)
