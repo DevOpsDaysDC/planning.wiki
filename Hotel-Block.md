@@ -1,3 +1,7 @@
+
+
+
+
 Westin Alexandria: 
 Rate: 
 # of rooms: Courtesy block of 20 
