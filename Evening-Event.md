@@ -1,7 +1,10 @@
 # Organizer: 
 Name: Michael Barbine 
+
 Twitter: @Bignerdlolz 
+
 Email: Michael.Barbine@fireeye.com or Barbine.michael@gmail.com 
+
 Phone Number: 540-671-1261
 
 # Attendees: 
