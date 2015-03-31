@@ -4,6 +4,9 @@ Twitter: @Bignerdlolz
 Email: Michael.Barbine@fireeye.com or Barbine.michael@gmail.com 
 Phone Number: 540-671-1261
 
+# Attendees: 
+MAX 150 Attendees 
+
 # Budget: 
 Need information on how much our budget is to determine how we pay for drinks, charge, etc. (tickets or fully covered)
 
@@ -39,9 +42,5 @@ Beer / Wine / Soda / Water - Covered for 2 hours - or use drink tickets
 
 Dinner: 
 Post Evening Event - Expect people to stick around and have dinner 
-
-# Attendees: 
-MAX 150 Attendees 
-
 
 
