@@ -9,8 +9,11 @@ Phone Number: 540-671-1261
 
 # Attendees: 
 MAX 150 Attendees 
+<
+EST: 200 
 
 # Budget: 
+
 Need information on how much our budget is to determine how we pay for drinks, charge, etc. (tickets or fully covered)
 
 # Location: 
