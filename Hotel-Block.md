@@ -1,8 +1,15 @@
 # Room Blocks:
+
 Westin Alexandria
+
 Rate: 
+
 Number of rooms: Courtesy block of 20 
+
 Courtesy Code: 
+
+Number to sales: 
+Laura - 7032538610
 
 
 #Action Items: 
