@@ -9,9 +9,11 @@ Number of rooms: Courtesy block of 20
 Courtesy Code: 
 
 Sales Contact:
-Name: 
 
+Name: 
 Laura 
+
+Phone:
 7032538610
 
 
