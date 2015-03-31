@@ -16,11 +16,15 @@ Trademark Restaurant and Bar (Co-located @ Westin Alexandria)
        - Require minimum amount of $ (waiting for more info) 
 
 # Location Info: 
-Location Website: http://trademarkdrinkandeat.com/
+Location Website: http://trademarkdrinkandeat.com
+
 Location Address: Drink and Eat - 20180 Jaimeson Ave. Alexadria, Va 
+
 Location Phone #: 703-253-8640
-Location Phone # (Sales): 
-Location Sales Email: 
+
+Location Phone # (Sales): TBD
+
+Location Sales Email: TBD
 
 # Time: 
 5 PM to 7 PM 
