@@ -34,7 +34,10 @@ Date: June 11th (Thursday)
  NEED SPONSORS 
 
 # Sponsor Benefits: 
-Tickets (drink tickets) can be sponsored, Sponsored Signage, Sponsor swag
+Tickets (drink tickets) can be sponsored
+Sponsored Signage "Welcome Sign" 
+Sponsored Swag
+
 
 # Coverage from DevOpsDays DC
 
