@@ -1,14 +1,14 @@
-Considerations: 
-        - hotel block for VIPs (10 rooms)
-	- courtesy rate 
+Westin Alexandria: 
+Rate: 
+# of rooms: Courtesy block of 20 
+Courtesy Code: 
+
 
 Action Items: Need to talk to each hotel and get a courtesy rate for the conference 
               Need to choose a hotel for venue and VIP block of rooms if budget allows it 
 
 
-HOTELS: 
-Westin Alexandria 
-Alexandria, VA 22314 
+OTHER HOTELS: 
 
 Embassy Suites Alexandria
  1900 Diagonal Road
