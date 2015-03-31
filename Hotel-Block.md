@@ -12,9 +12,14 @@ Number to sales:
 Laura - 7032538610
 
 
-#Action Items: 
+##Action Items: 
+
 Need to talk to each hotel and get a courtesy rate for the conference 
-Need to choose a hotel for venue and VIP block of rooms if budget allows it 
+
+Secure and pay for  10 rooms for organizers 
+
+Sign contract for room block at Westin 
+
 
 
 # OTHER HOTELS: 
