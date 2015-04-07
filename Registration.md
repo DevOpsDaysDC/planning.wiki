@@ -18,4 +18,4 @@
 - a page on the site that states "how to convince your boss that you **need** to be at DevOpsDC"
 
 # Registration Messages
-- [Month_Before]
+- (Month_Before)
