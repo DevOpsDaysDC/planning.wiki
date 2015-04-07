@@ -30,7 +30,7 @@
 - Little labels you can put on your badge to identify you (dev, ops, management, fed, speaker, sponsor, DevOpsDays veteran, *)
 - FAQ in advance (what to bring, food, logistics, building pictures)
 - Is there a theme for our registration?
-- Could we integrate Twilio? Register with selfie
+- Could we integrate Twilio?
 - Computing resources and services from sponsors
   - Pre-integrated DevOps environment
 
