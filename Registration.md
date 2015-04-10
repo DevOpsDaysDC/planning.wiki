@@ -20,3 +20,4 @@
 
 # Registration Messages
 - [Month Before Message](registration-message-month-before)
+- [Day Before Message / Survival Guide](registration-message-survival-guide)
