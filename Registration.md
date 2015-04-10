@@ -19,5 +19,20 @@
 - a page on the site that states "how to convince your boss that you **need** to be at DevOpsDC"
 
 # Registration Messages
-- [Month Before Message](registration-message-month-before)
-- [Day Before Message / Survival Guide](registration-message-survival-guide)
+##Attendees
+April 11: [Attendees CFP](registration-message-cfp)
+May 11: [Month Before Message](registration-message-month-before)
+When 90% Sold: [Almost Sold Out](registration-message-almost-sold-out)
+When Sold Out: [Sold Out](registration-message-sold-out)
+June 10: [Day Before Message / Survival Guide](registration-message-survival-guide)
+
+##Speakers: 
+May 28: [Two Weeks Before](registration-message-speaker-expectations)
+June 4: [Week Before](registration-message-speaker-reminder)
+
+##Registration Volunteers
+- May 26: [Volunteer Confirmation](registration-message-confirmation)
+- June 9: [Logistics and Expectations](registration-message-logistics)
+
+##Everybody
+June 15: [Thank You](registration-message-thank-you)
