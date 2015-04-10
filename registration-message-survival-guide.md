@@ -1,0 +1,7 @@
+- Date/Time/Location - link to registration page
+- Agenda
+- Attire
+- Directions/Parking
+- Question for Q&A
+- Twitter Hashtag
+- Any Sponsorship Blurbs/Links
