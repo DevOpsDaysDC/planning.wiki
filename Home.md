@@ -9,6 +9,7 @@ Welcome to the planning wiki!
 * [Sponsorship](sponsorship)
 * [Evening Event](evening-event)
 * [Hotel Block](Hotel Block)
+* [Registration](Registration)
 
 
 ## Logistics
