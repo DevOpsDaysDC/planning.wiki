@@ -1,3 +1,5 @@
+Also see [Registration Planning](registration-planning)
+
 # Ticket types
 - 25% set aside to *.gov email addresses
 - 75% for public
