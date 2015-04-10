@@ -2,9 +2,9 @@
 - [ ] May 21: 50% of registration volunteers (pick registration captain)
 - [ ] May 28: Draft of registration day of timeline
 - [ ] June 2 (or so): registration volunteers call
-- [ ] June 2: Registration FAQ for volunteers
+- [ ] June 2: Registration FAQ for volunteers; Volunteer assignments
+- [ ] June 2: Finalize registration day of timeline
 - [ ] June 9: Print out badges
-- [ ] June 8: Finalize registration day of timeline
 - [ ] June 11: Event
 
 #Questions
