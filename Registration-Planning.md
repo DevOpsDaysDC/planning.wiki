@@ -1,3 +1,22 @@
+#Rough Timeline
+- [ ] May 21: 50% of registration volunteers (pick registration captain)
+- [ ] May 28: Draft of registration day of timeline
+- [ ] June 2 (or so): registration volunteers call
+- [ ] June 2: Registration FAQ for volunteers
+- [ ] June 9: Print out badges
+- [ ] June 8: Finalize registration day of timeline
+- [ ] June 11: Event
+
+#Questions
+- tables and tablecloths
+- power and network
+- computer at table?
+- Probably no printer
+- We think nice badges
+- separate card with event information
+- swag bags?
+
+
 #Tasks
 - Select registration provider.
   - [Eventbrite](https://www.eventbrite.com/)
