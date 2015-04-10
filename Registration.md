@@ -24,7 +24,11 @@
 - [ ] May 11: [Month Before Message](registration-message-month-before)
 - [ ] When 90% Sold: [Almost Sold Out](registration-message-almost-sold-out)
 - [ ] When Sold Out: [Sold Out](registration-message-sold-out)
+- [ ] May 28 if Sold Out && Waitlist: [Cancel != Attending](registration-message-not-attending)
 - [ ] June 10: [Day Before Message / Survival Guide](registration-message-survival-guide)
+
+##Attendees Waitlist
+- [ ] June 4: [Waitlist update](registration-message-waitlist)
 
 ##Speakers: 
 - [ ] May 28: [Two Weeks Before](registration-message-speaker-expectations)
