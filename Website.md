@@ -11,14 +11,14 @@ Lead: Mark Cornick (@markcornick)
 * [Sponsorship information](http://www.devopsdays.org/events/2015-washington-dc/sponsor) - matrix of options, what we do and don't offer sponsors, etc.
 * [Contact page](http://www.devopsdays.org/events/2015-washington-dc/contact) - links to organizer sites/twitters, feed of DevOpsDaysDC twitter
 * [Code of conduct](http://www.devopsdays.org/events/2015-washington-dc/conduct) - standard DevOpsDays "don't be a jerk" policy
+* [CFP page](https://devopsdaysdc2015.busyconf.com/proposals/new)
+* [Registration](https://devopsdaysdc2015.busyconf.com/bookings/new)
+* [Logo](http://www.devopsdays.org/events/2015-washington-dc/logo.png)
+* [Sponsor Logos](http://www.devopsdays.org/events/2015-washington-dc/)
+
 
 ## What isn't there yet
 
-* Submissions page - https://github.com/DevOpsDaysDC/planning/issues/18
-* Registration page - https://github.com/DevOpsDaysDC/planning/issues/19
-* Program page - https://github.com/DevOpsDaysDC/planning/issues/20
-* Logo - https://github.com/DevOpsDaysDC/planning/issues/12
-* Sponsor logos on sidebar - https://github.com/DevOpsDaysDC/planning/issues/21
 * More content throughout
 
 ## How to update

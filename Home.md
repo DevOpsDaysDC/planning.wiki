@@ -1,4 +1,8 @@
-Welcome to the planning wiki!
+# DevOpsDays DC
+
+*A house divided against itself cannot stand*
+
+![Logo](http://www.devopsdays.org/events/2015-washington-dc/logo.png)
 
 ## Pages
 
