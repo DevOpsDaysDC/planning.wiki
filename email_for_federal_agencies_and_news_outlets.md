@@ -12,7 +12,7 @@ Since 2009, DevOps practitioners have been gathering for locally organized confe
 
 [DevOpsDays DC](http://www.devopsdays.org/events/2015-washington-dc/) is the best place for you and your fellow IT professionals to learn more about DevOps and meet with area practitioners who are putting DevOps principles to work every day.
 
-[Registration is open now](https://devopsdaysdc2015.busyconf.com/bookings/new) with special tickets available for government employees.  The  [call for presenters (CFP)]((https://devopsdaysdc2015.busyconf.com/proposals/new) is open through April 15.  [Sponsorship opportunities](http://www.devopsdays.org/events/2015-washington-dc/sponsor/) are also available.
+[Registration is open now](https://devopsdaysdc2015.busyconf.com/bookings/new) with special tickets available for government employees.  The  [call for presenters (CFP)](https://devopsdaysdc2015.busyconf.com/proposals/new) is open through April 15.  [Sponsorship opportunities](http://www.devopsdays.org/events/2015-washington-dc/sponsor/) are also available.
 
 Join us June 11 and 12 for DevOpsDays DC!
 
