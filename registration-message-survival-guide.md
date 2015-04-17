@@ -13,6 +13,9 @@
 * Casual
 * Come as you are
 
+- SWAG
+* No swag bags
+
 - Directions/Parking
 - Question for Q&A
 
