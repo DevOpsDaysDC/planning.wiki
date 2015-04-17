@@ -1,3 +1,5 @@
+Also see [Registration](registration)
+
 #Rough Timeline
 - [ ] May 21: 50% of registration volunteers (pick registration captain)
 - [ ] May 28: Draft of registration day of timeline
