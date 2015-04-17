@@ -8,13 +8,13 @@
 - [ ] June 11: Event
 
 #Questions
-- tables and tablecloths
+- tables and tablecloths - yes tablecloths
 - power and network
-- computer at table?
-- Probably no printer
-- We think nice badges
+- computer at table? - yes
+- Probably no printer - agreed, no printer
+- We think nice badges - yes
 - separate card with event information
-- swag bags?
+- swag bags? - no swag bags
 
 
 #Tasks
