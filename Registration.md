@@ -22,7 +22,7 @@ Also see [Registration Planning](registration-planning)
 
 # Registration Messages
 ##Attendees
-- [ ] April 11: [Attendees CFP](registration-message-cfp)
+- [x] April 11: [Attendees CFP](registration-message-cfp)
 - [ ] May 11: [Month Before Message](registration-message-month-before)
 - [ ] When 90% Sold: [Almost Sold Out](registration-message-almost-sold-out)
 - [ ] When Sold Out: [Sold Out](registration-message-sold-out)
