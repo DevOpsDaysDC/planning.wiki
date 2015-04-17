@@ -6,24 +6,24 @@
 * [Register Now](https://devopsdaysdc2015.busyconf.com/bookings/new)
 
 
-- Agenda
-
-- Attire
+## Agenda
+## Attire
 * Business casual
 * Casual
 * Come as you are
 
-- SWAG
+## SWAG
 * No swag bags
 
-- Directions/Parking
-- Question for Q&A
+## Directions/Parking
 
-- Twitter Hashtag
+## Question for Q&A
+
+## Twitter Hashtag
 * [@devopsdaysdc](http://twitter.com/devopsdaysdc)
 * [#doddc](https://twitter.com/search?f=realtime&q=%23doddc)
 
-- Any Sponsorship Blurbs/Links
+## Any Sponsorship Blurbs/Links
 
 Sincerely,  
 Your {{ event.compact_name }} Organizing Committee  
