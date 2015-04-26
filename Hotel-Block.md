@@ -1,6 +1,11 @@
 # Room Blocks:
 
-## Westin Alexandria
+## Westin Alexandria 
+# Recommended hotel and best rate
+Description: 
+
+The Westin is closest to the USPTO and the reception and we have negotiated a rate with 40 rooms blocked off. 
+
 Rate: $209 
 
 Number of rooms: 40 rooms x 2 nights
