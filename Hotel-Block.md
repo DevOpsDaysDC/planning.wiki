@@ -1,31 +1,17 @@
 # Room Blocks:
 
 ## Westin Alexandria
+Rate: $209 
+Number of rooms: 40 rooms x 2 nights
+Rate Code: DevOpsDays
 
-Rate: 
-
-Number of rooms: Courtesy block of 20 
-
-Courtesy Code: 
-
-Sales Contact:
+# Sales Contact:
 
 Name: 
 Laura 
 
 Phone:
 7032538610
-
-
-##Action Items: 
-
-Need to talk to each hotel and get a courtesy rate for the conference 
-
-Secure and pay for  10 rooms for organizers 
-
-Sign contract for room block at Westin 
-
-
 
 # OTHER HOTELS: 
 
