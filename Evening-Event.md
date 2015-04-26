@@ -42,12 +42,15 @@ Date: June 11th (Thursday)
 # Sponsor Benefits: 
 Sponsored Signage "Welcome Sign" 
 Sponsored Swag
+Sponsor the floating bars
+Sponsors for the hotel block 
 
 # Coverage from DevOpsDays DC
 
 FOOD: 
 
-Heavy appetizers
+Heavy appetizers (LOTS OF BACON) 
+
 Open bar for two hours
 
 Alcohol: 
