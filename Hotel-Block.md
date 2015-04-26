@@ -2,7 +2,9 @@
 
 ## Westin Alexandria
 Rate: $209 
+
 Number of rooms: 40 rooms x 2 nights
+
 Rate Code: DevOpsDays
 
 # Sales Contact:
