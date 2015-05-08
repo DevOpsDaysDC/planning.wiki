@@ -29,6 +29,11 @@ Don't forget to mark your calendars and invite your colleagues.
 
 Be sure to follow [@devopsdaysdc](http://twitter.com/devopsdaysdc) and the [#doddc](https://twitter.com/search?f=realtime&q=%23doddc&src=typd) hashtag for all the latest updates on DevOpsDays DC.
 
+**Code of Conduct**
+
+We value the participation of each member of the community and want all attendees to have an enjoyable and fulfilling experience. Accordingly, all attendees, speakers, sponsors, and staff are expected to show respect and courtesy to other attendees throughout the conference and at all conference events.
+
+Please take a few minutes to read and familiarize yourself with our [Code of Conduct](http://www.devopsdays.org/events/2015-washington-dc/conduct/).
 
 **Thank you** for being part of the inaugural DevOpsDays event in our nation's capital!  What questions can we answer for you?
 
