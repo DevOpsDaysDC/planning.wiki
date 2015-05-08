@@ -8,7 +8,7 @@ Hello DevOpsDays DC Sponsors!
 
 We are about five weeks out from DevOpsDays. THANK YOU for sponsoring our inaugural DevOpsDays in DC!
 
-We'll be sending a few of messages over the coming weeks to keep you up-to-date about all the latest information you need to know about DevOpsDays.  The tl;dr for today's email:
+We'll be sending a few of messages over the coming weeks to keep you up-to-date on all the latest information you need to know about DevOpsDays.  The tl;dr for today's email:
 
 * Register now.
 * Book your [room at the Westin](https://www.starwoodmeeting.com/events/start.action?id=1504211066&key=2B3D51D3) **before Monday at 5PM EDT** to take advantage of our group rate.
@@ -34,10 +34,10 @@ Please take a few minutes to read and familiarize yourself with our [Code of Con
 
 The USPTO, where we are hosting the conference, has very limited space to store anything that you may want to ship in advance.  We recommend that you ship your items to your attention at the [Westin](https://www.starwoodmeeting.com/events/start.action?id=1504211066&key=2B3D51D3) or wherever you are staying.  However, if you must ship things to the USPTO, please limit what you send and have it shipped no earlier than June 1, 2015.  Shipments to the USPTO should be addressed to:
 
-    USPTO
-    ATTN: Tim Luepke/ Madison Auditorium Concourse Level
-    600 Dunlay Street
-    Alexandria, VA 22314
+USPTO  
+ATTN: Tim Luepke/ Madison Auditorium Concourse Level  
+600 Dunlay Street  
+Alexandria, VA 22314
 
 The USPTO does not have shipping facilities on-site so you'll need to arrange pick-up or return shipping on your own.
 
@@ -45,7 +45,7 @@ The USPTO does not have shipping facilities on-site so you'll need to arrange pi
 
 DevOpsDays DC has capacity for 350 attendees and we are confident that we will sell out.  This is going to be a great opportunity for you to meet and have conversations with professionals interested in DevOps.
 
-Sponsors will not be given a list of all attendees nor will we have an automated lead retrieval system.  However, you are welcome to ask attendees to participate in drawings or use other means to gather relevant contact information.  Like most DevOpsDays events, the best way to make connections will be through conversations with the attendees.
+Sponsors will not be given a list of all attendees nor will we have an automated lead retrieval system.  However, you are welcome to ask attendees to participate in drawings or use other means to gather relevant contact information.  Like other DevOpsDays events, the best way to make connections will be through conversations with the attendees.
 
 Current registrants include people from the companies in the list attached.
 
