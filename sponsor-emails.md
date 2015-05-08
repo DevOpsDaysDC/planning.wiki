@@ -1,5 +1,11 @@
 # Emails to Sponsors
 
+## Next sponsor email
+
+* Table sizes
+* Floor plan
+* Power - Offered to Platinum sponsors in order paid.
+
 ## 8 May 2015
 
 **Subject** DevOpsDays DC - Sponsor Update
