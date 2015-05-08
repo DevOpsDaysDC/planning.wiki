@@ -47,16 +47,20 @@ Huge thanks to our DevOpsDays DC Sponsors!
 * Platinum
   * [USPTO](http://www.uspto.gov/)
   * [Excella Consulting](http://www.excella.com/)
-  * [Sumologic](http://www.sumologic.com/)
+  * [Sumo Logic](http://www.sumologic.com/)
   * [Netuitive](http://www.netuitive.com/)
   * [Ansible](http://www.ansible.com/)
   * [Chef](http://www.chef.io)
   * [CustomInk](http://www.customink.com)
+  * [Elastic](http://elastic.co)
 * Gold
   * [InfoZen](http://www.infozen.com/)
   * [Sonatype](http://www.sonatype.com/)
   * [Comcast](http://www.comcast.com/)
   * [Circonus](http://circonus.com/)
   * [Opus Group LLC](http://opusgroupllc.com/)
+  * [Fugue](https://www.fugue.it/)
+  * [RedHat](http://www.redhat.com/en)
+  * [BlackMesh](http://www.blackmesh.com/)
 * Silver
   * [Puppet Labs](https://puppetlabs.com/)
