@@ -27,7 +27,7 @@ Don't forget to mark your calendars and invite your colleagues.
 
 **Twitter**
 
-Be sure to follow [@devopsdaysdc](http://twitter.com/devopsdaysdc) and the [#doddc](https://twitter.com/search?f=realtime&q=%23doddc&src=typd) hashtag for all the latest updates on DevOpsDays DC.
+Be sure to follow [@devopsdaysdc](http://twitter.com/devopsdaysdc) and the [#doddc](https://twitter.com/search?f=realtime&q=%23doddc) hashtag for all the latest updates on DevOpsDays DC.
 
 **Code of Conduct**
 
