@@ -1,9 +1,9 @@
 After attending DevOpsDays Austin (May 4-5, 2015), here are some observations that might help us with DevOpsDays DC.
 
 ##Registration
-Registration had two tables with badges and lanyards, each staffed with two volunteers. The shirts and event swag was on a table in between the two "badge" tables. Shirts were stacked by size. They had stickers and coasters, too.
+Registration had two tables with badges and lanyards, each staffed with two volunteers. The shirts and event swag was on a table in between the two "badge" tables. Shirts were stacked by size. They had branded stickers, small notebooks, and coasters, too.
 
-The benefit of this layout was that it increased flow. They split the badge pickup (A-L and M-Z) from the swag pickup. Grab your badge, turn around and grab your swag, then head into the event.
+The benefit of this layout was that it increased flow. They split the badge pickup (last names "A-L" and "M-Z") from the swag pickup. Grab your badge, turn around and grab your swag, then head into the event.
 
 ![](/DevOpsDaysDC/planning/wiki/DevOpsDays-Austin/IMG_0260.jpg)
 ![](/DevOpsDaysDC/planning/wiki/DevOpsDays-Austin/IMG_0261.jpg)
