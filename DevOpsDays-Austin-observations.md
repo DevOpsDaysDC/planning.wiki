@@ -27,7 +27,7 @@ The stage setup was pretty simple. A table with power had the laptop driving the
 ![](/DevOpsDaysDC/planning/wiki/DevOpsDays-Austin/IMG_0267.jpg)
 
 ##Badges and Lanyards
-The badges and lanyards were top notch. No cheap stuff here. The badges had the info printed on both sides so that if the badge flipped around, you could still see the attendee's info. Nice feature. The lanyards were tough. Badges and lanyards were ordered through [Access Event Solutions](http://www.accesseventsolutions.com/). Notice there wasn't any "sponsor", "speaker", or "organizer" identifiers on the badge. This kept everyone on an equal playing field and reduced intimidation during the open spaces, especially.
+The badges and lanyards were top notch. No cheap stuff here. The badges had the info printed on both sides so that if the badge flipped around, you could still see the attendee's info. Nice feature. The lanyards were tough. Badges and lanyards were ordered through [Access Event Solutions](http://www.accesseventsolutions.com/). Notice there weren't any "sponsor", "speaker", or "organizer" identifiers on the badge. This kept everyone on an equal playing field and reduced intimidation during the open spaces, especially.
 
 ![](/DevOpsDaysDC/planning/wiki/DevOpsDays-Austin/IMG_0271.jpg)
 
@@ -35,5 +35,5 @@ The badges and lanyards were top notch. No cheap stuff here. The badges had the 
 1. We should have a speaker timer, like an iPad with a stop watch visible from the stage. Flipping up paper signs at "10 mins", "5 mins", "1 min", "Done" didn't work great.
 2. They had a charity fundraiser. They asked for donations in return for swag from previous years to aid the local food bank.
 3. Speaker gifts. They had them. Keynotes got cool swag. Ignites got less cool swag (I think).
-4. The wifi network name included the sponsor's name, in this, Ansible. Cool idea and should be valuable for the sponsor.
+4. The wifi network name included the sponsor's name, in this case, Ansible. Cool idea and should be valuable for the sponsor.
 5. There was a "share" at the end of each day where the attendees could grab the mike and share something they learned during the day. Took longer on the second day than the first.
