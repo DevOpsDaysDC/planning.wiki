@@ -23,8 +23,8 @@ Also see [Registration Planning](registration-planning)
 # Registration Messages
 ##Attendees
 - [x] April 11: [Attendees CFP](registration-message-cfp)
-- [ ] May 11: [Month Before Message](registration-message-month-before)
-- [ ] When 90% Sold: [Almost Sold Out](registration-message-almost-sold-out)
+- [x] May 11: [Month Before Message](registration-message-month-before)
+- [x] When 90% Sold: [Almost Sold Out](registration-message-almost-sold-out)
 - [ ] When Sold Out: [Sold Out](registration-message-sold-out)
 - [ ] May 28 if Sold Out && Waitlist: [Cancel != Attending](registration-message-not-attending)
 - [ ] June 10: [Day Before Message / Survival Guide](registration-message-survival-guide)
