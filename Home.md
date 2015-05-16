@@ -14,7 +14,7 @@
 * [Evening Event](evening-event)
 * [Hotel Block](Hotel Block)
 * [Registration](Registration)
-
+* [Volunteer Assignment Grid](volunteer-grid)
 
 ## Logistics
 * [@devopsdaysdc](http://twitter.com/devopsdaysdc)
