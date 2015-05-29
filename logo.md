@@ -1,3 +1,3 @@
 # Draft DevOpsDC Logos
 
-![DevOpsDC Draft Logos #1-3](http://i.imgur.com/bVSvBdy.png)
+![Imgur](http://i.imgur.com/If6ayZD.jpg)
