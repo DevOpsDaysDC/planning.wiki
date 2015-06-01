@@ -36,4 +36,4 @@ The badges and lanyards were top notch. No cheap stuff here. The badges had the 
 2. They had a charity fundraiser. They asked for donations in return for swag from previous years to aid the local food bank.
 3. Speaker gifts. They had them. Keynotes got cool swag. Ignites got less cool swag (I think).
 4. The wifi network name included the sponsor's name, in this case, Ansible. Cool idea and should be valuable for the sponsor.
-5. There was a "share" at the end of each day where the attendees could grab the mike and share something they learned during the day. Took longer on the second day than the first.
+5. There was a "share" at the end of each day where the attendees could grab the mic and share something they learned during the day. Took longer on the second day than the first.
