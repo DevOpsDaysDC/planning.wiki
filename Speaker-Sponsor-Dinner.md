@@ -1,6 +1,5 @@
 # Speaker / Sponsor / Organizer Dinner 
 
-## Registration:
 # You must register for the dinner and select your entrée: 
 # Registration: https://devopsdaysdc.busyconf.com/bookings/new
 
