@@ -18,7 +18,7 @@
  
 * Watermelon Gazpacho Martini
 
-* Or
+Or
 
 * Grilled Asparagus & Warm Brie Crostini
  
@@ -30,14 +30,10 @@
 
 * Steak & Fries
 * Beer Can Chicken
-* (from current menu is fine)
- 
-* Grilled Salmon (new version)
-* Parmesan risotto, asparagus tips, caponata butter
+* Grilled Salmon with parmesan risotto, asparagus tips, caponata butter
  
 ### VEGAN/VEGETARIAN OPTION
-* Vegan Mushroom Ravioli
-* Eggplant Tomato Sauce
+* Vegan Mushroom Ravioli w/ Eggplant Tomato Sauce
  
 ### Dessert
 * Flourless Chocolate Torte (is best option to cover most allergies)
