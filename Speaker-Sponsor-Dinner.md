@@ -1,4 +1,8 @@
-## Trademark Drink and Eat - June 10th Dinner - 7PM 
+## Trademark Drink and Eat 
+## June 10th Dinner 
+## Time 7PM 
+
+
 
 
 
