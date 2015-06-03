@@ -13,6 +13,7 @@
 * [Sponsorship](sponsorship)
 * [Evening Event](evening-event)
 * [Hotel Block](Hotel Block)
+* [Speaker / Sponsor Dinner] (Speaker-Sponsor-Dinner)
 * [Registration](Registration)
 * [Volunteer Assignment Grid](volunteer-grid)
 
