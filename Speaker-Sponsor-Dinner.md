@@ -1,10 +1,15 @@
 # Speaker / Sponsor / Organizer Dinner 
 
 ### Date: 
+
 * June 10th Dinner 
+
 ### Time:
+
 * 7PM 
+
 ### Where: 
+
 * Trademark Drink and Eat - Center of dining room 
 
 ## Menu: 
