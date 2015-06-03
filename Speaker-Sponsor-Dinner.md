@@ -16,6 +16,7 @@
 * Trademark Drink and Eat - Center of dining room 
 
 ## Menu: 
+Unlimited beer and wine from 7PM to 9PM 
 
 ### First Course (must choose before event)
  
@@ -38,10 +39,6 @@ Or
 ### VEGAN/VEGETARIAN OPTION
 * Vegan Mushroom Ravioli w/ Eggplant Tomato Sauce
  
-### Dessert
-* Flourless Chocolate Torte (is best option to cover most allergies)
-
-
 
 
 
