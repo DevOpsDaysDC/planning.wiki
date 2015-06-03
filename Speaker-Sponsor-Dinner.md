@@ -2,7 +2,7 @@
 
 ## Registration:
 # You must register for the dinner and select your entrée: 
-# Here: https://devopsdaysdc.busyconf.com/bookings/new
+# Registration: https://devopsdaysdc.busyconf.com/bookings/new
 
 ### Date: 
 
