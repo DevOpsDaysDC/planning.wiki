@@ -8,7 +8,10 @@ The person may have registered after we sent the badge info for production or th
 Ask the person whose place they’re taking. Find that person on the registration sheet to verify the registration. Have them write their information (at least name, company, and email) next to the registered person’s on the registration sheet. Find the registered person’s badge. Ask them to write their name, company, and Twitter handle (if they have one) on one of the white sticky labels and hand them the badge to put it on. After they’ve done that, tell them to get a lanyard and t-shirt and have a good time at the event. Check the registered person’s name off on the registration sheet.
 
 ##Person isn’t registered — they’re a “walk-in”.
-Sorry, we don’t have any more tickets available so we can’t accommodate anyone else. We’re sold out.ny 
+Sorry, we don’t have any more tickets available so we can’t accommodate anyone else. We’re sold out.
+
+##Press
+Please direct any press individuals to registration leads (see Random issue section below). 
 
 ##Special issues, special guest, special situation
 We will appoint a registration captain to whom all issues will be addressed that cannot be smoothly handled within a couple of minutes with the above procedures. The first goal is to keep registration moving smoothly for persons without problem. Persons with problems should be directed to a separate queue for the registration captain.
