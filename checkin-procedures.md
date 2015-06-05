@@ -11,4 +11,4 @@ Ask the person whose place they’re taking. Find that person on the registratio
 Sorry, we don’t have any more tickets available so we can’t accommodate anyone else. We’re sold out.
 
 ##Random issue you have no idea how to handle.
-Find one of the registration leads — Jeff Gallimore (703-980-9420, jeff.gallimore@excella.com) and Greg Elin (917-304-3488, gremlin@gitmachines.com) — or send a message to the Registration Team in VictorOps.
+Find one of the registration leads — Jeff Gallimore (703-980-9420, jeff.gallimore@excella.com) and Greg Elin (917-304-3488, gregelin@gitmachines.com) — or send a message to the Registration Team in VictorOps.
