@@ -46,3 +46,7 @@ Also see [Registration Planning](registration-planning)
 
 ##Everybody
 - [ ] June 15: [Thank You](registration-message-thank-you)
+
+##"Day Of" Procedures
+- [ ] [Checking people in](checkin-procedures)
+- [ ] [Registration supplies](registration-supplies)
