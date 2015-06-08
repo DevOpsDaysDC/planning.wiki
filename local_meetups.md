@@ -23,7 +23,7 @@
 |Nova Node|http://www.meetup.com/Nova-Node/|February 9, 2012|603|13-Jun
 |DC Agile Software Testing Group|http://www.meetup.com/D-CAST/|March 3, 2011|594|&nbsp;
 |NoVA Code & Coffee|http://www.meetup.com/NoVA-Code-Coffee/|April 29, 2014|579|20-Jun
-|DC Areaa Drupan Meetup Group|http://www.meetup.com/drupal-dc/|September 22, 2008|557|16-Jun
+|DC Areaa Drupal Meetup Group|http://www.meetup.com/drupal-dc/|September 22, 2008|557|16-Jun
 |Baltimore Lean Startup|http://www.meetup.com/Baltimore-LeanStartup/|April 9, 2012|555|&nbsp;
 |Ployglot Programming DC|http://www.meetup.com/Polyglot-Programming-DC/|May 8, 2014|503|1-Jul
 |Learn Ruby in DC|http://www.meetup.com/Learn-Ruby-in-DC/|May 11, 2013|489|&nbsp;
@@ -41,7 +41,7 @@
 |Rails Girls DC|http://www.meetup.com/railsgirlsdc/|June 13, 2014|194|&nbsp;
 |Papers We Love DC|http://www.meetup.com/Papers-We-Love-DC/|July 12, 2014|181|&nbsp;
 |DC Linux Users Group|http://www.meetup.com/DC-Linux-Users-Group/|October 14, 2014|178|&nbsp;
-|DevOpss CV|http://www.meetup.com/DevOpsCV/|January 25, 2013|139|&nbsp;
+|DevOps CV|http://www.meetup.com/DevOpsCV/|January 25, 2013|139|&nbsp;
 |Washington Cloud Computing|http://www.meetup.com/Washington-Cloud-Computing-Meetup/|August 9, 2014|132|&nbsp;
 |Docker Baltimore|http://www.meetup.com/Docker-Baltimore/|August 8, 2014|128|&nbsp;
 |NOVA Software Architecture Round Table|http://www.meetup.com/NOVA-Architecture-Round-Table-Meetup/|April 20, 2015|122|12-Jul
@@ -49,3 +49,4 @@
 |Scale DE|http://www.meetup.com/Scale-DC/|May 29, 2013|75|&nbsp;
 |DC Technology Ops|http://www.meetup.com/DC-Technology-Ops/|March 9, 2015|41|18-Jun
 |Sonatype Nexus Community Meetup|http://www.meetup.com/Sonatype-Nexus-Meetup/|April 9, 2015|40|&nbsp;
+|Baltimore LOPSA|http://crabbyadmins.org/|June 3, 2015||&nbsp;
