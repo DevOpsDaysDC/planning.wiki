@@ -1,4 +1,5 @@
 * Badges (with names and blanks)
+** Badges being sent to Westin
 * Lanyards
 * T-shirts
 * White sticky labels (for "day of" registration changes)
@@ -7,4 +8,4 @@
 * Four printed registration sheets
 * Six printed "day of" registration procedure sheets
 * Dymo printer (Greg)
-* Badges being sent to Westin
+* Rubber bands (to keep badges grouped together)
