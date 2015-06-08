@@ -6,4 +6,4 @@
 * Pens
 * Four printed registration sheets
 * Six printed "day of" registration procedure sheets
-* Dymo printer
+* Dymo printer (Greg)
