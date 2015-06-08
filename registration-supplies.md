@@ -1,5 +1,5 @@
 * Badges (with names and blanks)
-** Badges being sent to Westin
+    * Badges being sent to Westin
 * Lanyards
 * T-shirts
 * White sticky labels (for "day of" registration changes)
