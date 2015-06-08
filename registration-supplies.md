@@ -7,3 +7,4 @@
 * Four printed registration sheets
 * Six printed "day of" registration procedure sheets
 * Dymo printer (Greg)
+* Badges being sent to Westin
