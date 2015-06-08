@@ -5,3 +5,4 @@
 * Black Sharpies
 * Pens
 * Four printed registration sheets
+* Six printed "day of" registration procedure sheets
