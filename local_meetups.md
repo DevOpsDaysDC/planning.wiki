@@ -51,3 +51,4 @@
 |Sonatype Nexus Community Meetup|http://www.meetup.com/Sonatype-Nexus-Meetup/|April 9, 2015|40|&nbsp;
 |Baltimore LOPSA|http://crabbyadmins.org/|June 3, 2015||&nbsp;
 |NoVA MAMaL (Monitoring, Alerting, Metrics & Logging)|http://www.meetup.com/NoVA-MAMAL/|October 2014|313|&nbsp;
+|The Baltimore Washington Tech Meetup|http://www.meetup.com/BWTech/|Jaunary 2009|1072|&nbsp;
