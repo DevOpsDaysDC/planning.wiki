@@ -4,17 +4,21 @@
 
 ![Logo](http://www.devopsdays.org/events/2015-washington-dc/logo.png)
 
+[DevOpsDays DC](http://www.devopsdays.org/events/2016-washington-dc/) will be held [June 8-9, 2016](confernce_date) at the [US Patent and Trademark Office in Alexandria, VA](location).
+
 ## Pages
 
 * [Date](conference_date)
 * [Location](location)
 * [Roles](2015-roles)
-* [Sponsorship](2015-sponsorship)
+* [Sponsorship](sponsorship)
+<!--
 * [Evening Event](2015-evening-event)
 * [Hotel Block](2015-Hotel Block)
 * [Speaker / Sponsor Dinner](2015-Speaker-Sponsor-Dinner)
 * [Registration](2015-Registration)
 * [Volunteer Assignment Grid](2015-volunteer-grid)
+-->
 
 ## Logistics
 * [@devopsdaysdc](http://twitter.com/devopsdaysdc)
@@ -22,18 +26,17 @@
   * [wiki](https://github.com/DevOpsDaysDC/planning/wiki)
   * [issues](https://github.com/DevOpsDaysDC/planning/issues) also listed on a [waffle board](https://waffle.io/DevOpsDaysDC/planning)
 * Meet on a regular basis somewhere that's metro-rail accessible or via Hangout or similar
-* [Location Selection](Location-Selection)
 
 ## Agendas & Notes
 
-* [2014-12-09](2014-12-09-agenda)
-* [2014-11-18](2014-11-18-agenda)
-* [2015-04-17](2015-04-17-meeting)
+* [2015-12-17 stickies board](https://stickies.io/boards/56719a338dd862584e91a367#1)
 
+<!--
 ## Invitations
 
 * [Invite to potential co-organizers](2015-initial_invite)
 * [Invite to other meetup organizers](2015-meetup_organizer_invite)
+-->
 
 ## 2015 Archive
 
