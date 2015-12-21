@@ -6,7 +6,7 @@
 
 ## Pages
 
-* [Date](conference_dates)
+* [Date](conference_date)
 * [Location](location)
 * [Roles](2015-roles)
 * [Sponsorship](2015-sponsorship)
