@@ -5,7 +5,7 @@
 * Ignite Proposals & Facilitator -
 * [Website Updates](Website) - Mark Cornick
 * Sponsors - Jason Simpson
-* [Registration](Registration), invoicing, etc. -
+* [Registration](Registration), invoicing, etc. - Jeff Gallimore & Greg Elin
 * Venue & Catering - Mike DelNegro
 * Volunteer Coordinator -
 * Hotel Block -
