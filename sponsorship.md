@@ -19,3 +19,5 @@
 
 
 ## Target Companies
+
+* Sponsors of DevOpsDays DC 2015 - 10% discount?

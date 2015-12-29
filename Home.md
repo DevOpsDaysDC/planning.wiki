@@ -12,10 +12,10 @@
 * [Location](location)
 * [Roles](roles)
 * [Sponsorship](sponsorship)
+* [Evening Event](evening-event)
+* [Hotel Block](hotel-block)
 
 <!--
-* [Evening Event](2015-evening-event)
-* [Hotel Block](2015-Hotel Block)
 * [Speaker / Sponsor Dinner](2015-Speaker-Sponsor-Dinner)
 * [Registration](2015-Registration)
 * [Volunteer Assignment Grid](2015-volunteer-grid)
