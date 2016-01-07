@@ -1,4 +1,15 @@
 Ideas for 2016 Evening Events:
 
+Evening Event (Day before conf): TBD
+* ideas? Game night 
+* Sponsor dinner 
+
+
+Day 1 Evening Event: TBD
 * Game night
 * Happy hour
+
+Day 2 Evening Event: TBD 
+* TBD 
+
+
