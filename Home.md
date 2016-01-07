@@ -12,7 +12,7 @@
 * [Location](location)
 * [Roles](roles)
 * [Sponsorship](sponsorship)
-* [Evening Event](evening-event)
+* [Evening EventS](evening-events)
 * [Hotel Block](hotel-block)
 
 <!--
