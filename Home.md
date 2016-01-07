@@ -14,6 +14,7 @@
 * [Sponsorship](sponsorship)
 * [Evening EventS](evening-events)
 * [Hotel Block](hotel-block)
+* [Volunteers](Volunteers)
 
 <!--
 * [Speaker / Sponsor Dinner](2015-Speaker-Sponsor-Dinner)
