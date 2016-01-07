@@ -7,7 +7,9 @@ Evening Event (Day before conf): TBD
 
 Day 1 Evening Event: TBD
 * Game night
-* Happy hour
+* Happy hour 
+* Laser tag? http://www.shadowlandadventures.com/the-experience/
+
 
 Day 2 Evening Event: TBD 
 * TBD 
