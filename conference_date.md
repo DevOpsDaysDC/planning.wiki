@@ -6,7 +6,7 @@ DevOpsDays DC will happen over two consecutive days.
 
 Conferences happening around the same time:
 
-** Add Start and Stop Time each day 
+**Add Start and Stop Time each day 
 
 Start Time: 
 
