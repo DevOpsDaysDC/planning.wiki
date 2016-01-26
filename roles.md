@@ -7,7 +7,7 @@
 * Sponsors - Jason Simpson
 * [Registration](Registration), invoicing, etc. - Jeff Gallimore & Greg Elin
 * Venue & Catering - Mike DelNegro
-* Volunteer Coordinator - Michael Barbine && ??
+* Volunteer Coordinator - Michael Barbine && Alicia Barbine && ? 
 * Hotel Block - Michael Barbine
 * T-Shirts, stickers, and signage - Jake Vanderdray, CustomInk
 * Evening Event(s) - Michael Barbine
