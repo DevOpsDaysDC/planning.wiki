@@ -1,8 +1,10 @@
 Ideas for 2016 Evening Events:
 * Laser tag? http://www.shadowlandadventures.com/the-experience/
 * Top Golf? http://topgolf.com/us/alexandria/
-* Yacht Tour - http://www.potomacriverboatco.com/charter-rates.php
-
+* Yacht Charter/Party Boat - http://www.potomacriverboatco.com/charter-rates.php
+* USPTO - Atrium Party 
+* Carlyle Club
+* Trademark Drink and Eat (last year) 
 
 Evening Event (Day before conf): TBD
 * Sponsor dinner?
