@@ -1,3 +1,4 @@
-List Names and Email Addresses:
+List Names and Email 
 
-Alicia Barbine - TeamBarbine@gmail.com
+As needed - Alicia Barbine - TeamBarbine@gmail.com
+Tshirt Design + Faciltitator - Terry Watkins - TeeWatkins@Mac.com
