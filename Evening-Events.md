@@ -6,6 +6,9 @@ Ideas for 2016 Evening Events:
 * Carlyle Club
 * Trademark Drink and Eat (last year) 
 
+Photography: 
+* RFP Requested. Michael Clements Photography. Evening Events Only. 
+
 Evening Event (Day before conf): TBD
 * Sponsor dinner?
 
