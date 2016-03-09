@@ -1,32 +1,52 @@
 Ideas for 2016 Evening Events:
-* Laser tag? http://www.shadowlandadventures.com/the-experience/
-* Top Golf? http://topgolf.com/us/alexandria/
-* Yacht Charter/Party Boat - http://www.potomacriverboatco.com/charter-rates.php
-* USPTO - Atrium Party 
+
+* Top Golf - http://topgolf.com/us/alexandria/
 * Carlyle Club
 * Trademark Drink and Eat (last year) 
+* Other ideas? 
+
+ideas:
+Entertainment Cruises - $159 pp - Odyssey Cruise Ship 
+* Cons
+- Bad location
+- Expensive
 
 Photography: 
+
 * RFP Requested. Michael Clements Photography. Evening Events Only. 
 
-Evening Event (Day before conf): TBD
-* Sponsor dinner?
+Massage Therapist(s): 
+$100 / hr - per masseuse 
+
+Ice Sculpting: 
+DevOpsDays Ice Sculpture 
 
 
-Day 1 Evening Event: 
+* Evening Event - June 7th - 6 PM 
+VIP & Sponsor Dinner
+Trademark Drink & Eat 
 
-* Game night? ++
-* Happy hour 
+DOD - June 8th - Evening Event: 
+
+Top Golf 
+$55 PP 
+
+Pros: 
+Golf, games, lots of space, outdoor area, room for a band etc. 
+
+Cons:
+Beer and Wine only 
+10 minutes from USPTO 
 
 Day 2 Evening Event:
 
-* TBD 
+TBD - Depends 
+
 
 Restaurants: 
 
 * Trademark Drink and Eat (Last years venue) 
-*Carlyle Club 
-* And the aforementioned in the ideas section should also be able to handle a large group. 
+* Carlyle Club 
+* Topgolf 
 
-** INFO: 
-I have all 3 nights held at the same restaurant until further decisions are made. I've reached out to Topgolf, Carlyse club and Shadowland for info. - Michael - Barbine.Michael@gmail.com - 540-671-1261 - 1/6/2016 
+Michael - Barbine.Michael@gmail.com - 540-671-1261 - 1/6/2016 
