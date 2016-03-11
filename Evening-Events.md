@@ -1,25 +1,25 @@
 Ideas for 2016 Evening Events:
 
 * Top Golf - http://topgolf.com/us/alexandria/
-* Carlyle Club
+** Carlyle Club
 * Trademark Drink and Eat (last year) 
-* Other ideas? 
 
-ideas:
-Entertainment Cruises - $159 pp - Odyssey Cruise Ship 
-* Cons
-- Bad location
-- Expensive
 
 Photography: 
-
-* RFP Requested. Michael Clements Photography. Evening Events Only. 
+$200 an hr for evening event coverage only. 
 
 Massage Therapist(s): 
 $100 / hr - per masseuse 
 
 Ice Sculpting: 
 DevOpsDays Ice Sculpture 
+$500 per sculpture. Mock ups requested.
+
+Band:
+Detached Retina - playing at the June 8th event. 
+
+Party Swag: 
+TBD 
 
 
 * Evening Event - June 7th - 6 PM 
@@ -40,8 +40,7 @@ Beer and Wine only
 
 Day 2 Evening Event:
 
-TBD - Depends 
-
+TBD - After conference event. 
 
 Restaurants: 
 
