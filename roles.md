@@ -2,7 +2,7 @@
 
 * Conference Chair - Nathen
 * Talk Proposals & Speaker Coordinator - Ramez
-* Ignite Proposals & Facilitator - Michael Barbine && ?? && ?? 
+* Ignite Proposals & Facilitator - James Martin
 * [Website Updates](Website) - Mark Cornick
 * Sponsors - Jason Simpson
 * [Registration](Registration), invoicing, etc. - Jeff Gallimore & Greg Elin
