@@ -10,3 +10,5 @@ Themes for DevOpsDays 2017
 * Air gapped and classified networks
 * Enterprise
 * Startup
+* Culture of DevOps
+* Future of DevOps in DC
