@@ -11,5 +11,8 @@
 * Hotel Block - 
 * T-Shirts, stickers, and signage - (Jake / CustomInk)
 * Evening Event(s) - Outsource?!
+* Marketing
+  * group ticket sales, social media, cfp, etc.
+
 
 We also need on-site volunteers, etc.  This is a significant commitment.  
