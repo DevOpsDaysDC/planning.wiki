@@ -17,6 +17,8 @@
 * Minimal security procedures for attendees
 * Not a hotel, because of cost
 * Prefer free or inexpensive location
+* Local food options for people that want to go off site for meals
+* Good flow throughout the venue for easy access to sponsors and food
 
 
 ## Potential Locations
@@ -52,3 +54,5 @@
 
 ### Arena Stage
   * http://www.arenastage.org/
+
+### NIH in Bethesda
