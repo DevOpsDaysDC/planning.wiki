@@ -12,3 +12,5 @@ Themes for DevOpsDays 2017
 * Startup
 * Culture of DevOps
 * Future of DevOps in DC
+
+Objectives and Purpose of DevOpsDays DC.  Why are we doing this?
