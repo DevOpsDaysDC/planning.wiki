@@ -4,7 +4,8 @@
 
 ![Logo](https://legacy.devopsdays.org/events/2015-washington-dc/logo.png)
 
-[DevOpsDays DC](http://www.devopsdays.org/events/2016-washington-dc/) will be held [June 8-9, 2016](confernce_date) at the [US Patent and Trademark Office in Alexandria, VA](location).
+DevOpsDays DC is returning in 2017.  We are tracking all of our planning
+activities in this wiki.
 
 ## Pages
 
