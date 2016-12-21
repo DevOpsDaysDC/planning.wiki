@@ -13,6 +13,7 @@
 * Evening Event(s) - Outsource?!
 * Marketing
   * group ticket sales, social media, cfp, etc.
+* A/V coordinator (including streaming?, recording, editing, etc.)
 
 
 We also need on-site volunteers, etc.  This is a significant commitment.  
