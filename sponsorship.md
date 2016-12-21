@@ -20,5 +20,4 @@
 
 ## Target Companies
 
-* Sponsors of DevOpsDays DC 2015 - 10% discount?
-* Uber Event Code For Black Car Option? (Sponsors, VIP, 2015 attendees?) *
+* Sponsors of DevOpsDays DC 2016 - 10% discount?

@@ -2,12 +2,5 @@
 
 DevOpsDays DC will happen over two consecutive days.
 
-**Wedensday, June 8, 2016 and Thursday, June 9, 2016.**
-
-Conferences happening around the same time:
-
-**Add Start and Stop Time each day**
-
-Start Time: 
-
-Stop Time: 
+We are targeting dates in June and July and prefer to run the conference in the
+middle of the week, either Tuesday and Wednesday or Wednesday and Thursday.

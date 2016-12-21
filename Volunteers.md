@@ -1,5 +1,2 @@
-List Names and Email 
-
-As needed - Alicia Barbine - TeamBarbine@gmail.com 
-
-Tshirt Design + Facilitator - Terry Watkins - TeeWatkins@Mac.com
+Volunteering for DevOpsDays DC involves significant time commitment during the
+event.
