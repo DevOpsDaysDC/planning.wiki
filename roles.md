@@ -14,6 +14,7 @@
 * Marketing
   * group ticket sales, social media, cfp, etc.
 * A/V coordinator (including streaming?, recording, editing, etc.)
+* VIP coordinator / white glove service for some speakers / attendees.
 
 
 We also need on-site volunteers, etc.  This is a significant commitment.  
