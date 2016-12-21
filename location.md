@@ -17,7 +17,9 @@
 * Minimal security procedures for attendees
 * Not a hotel, because of cost
 * Prefer free or inexpensive location
-* Local food options for people that want to go off site for meals
+* Onsite catering
+  * Local food options for people that want to go off site for meals
+* Onsite staff for things like security, set-up, clean-up, furniture, etc.
 * Good flow throughout the venue for easy access to sponsors and food
 
 
