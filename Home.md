@@ -16,6 +16,7 @@ activities in this wiki.
 * [Evening EventS](evening-events)
 * [Hotel Block](hotel-block)
 * [Volunteers](Volunteers)
+* [Themes](Themes)
 
 ## Logistics
 * [@devopsdaysdc](http://twitter.com/devopsdaysdc)
