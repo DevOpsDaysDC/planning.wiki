@@ -61,4 +61,8 @@
 
 ### Capital One
 
+  * auditorium seats approx. 450 
+  * lots of breakout rooms
+  * contact: github.com/jdamick 
+
 ### Fannie Mae / Freddie Mac
