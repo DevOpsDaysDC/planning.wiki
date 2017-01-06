@@ -29,6 +29,12 @@
   * Where we've held the conference the last two years
   * We have likely outgrown the space
 
+### Capital One
+
+  * auditorium seats approx. 450
+  * lots of breakout rooms
+  * contact: github.com/jdamick
+
 ###  Andrew W. Mellon Auditorium
   * Constitution Avenue, between 12th and 14th Streets, NW
   * Up to 1,000 guests
@@ -58,11 +64,5 @@
   * http://www.arenastage.org/
 
 ### NIH in Bethesda
-
-### Capital One
-
-  * auditorium seats approx. 450 
-  * lots of breakout rooms
-  * contact: github.com/jdamick 
 
 ### Fannie Mae / Freddie Mac
