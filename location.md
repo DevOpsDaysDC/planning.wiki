@@ -56,6 +56,11 @@
 ### NIST
 
 ### Clarice Smith Performing Arts Center
+  * https://theclarice.umd.edu/rentals
+  * The center has several large auditoriums, we would probably also need the pavilion
+    * Kay Theater - 626 seats (concert style) https://theclarice.umd.edu/venues/kay-theatre
+    * Grand Pavilion - standing receptions for 500 guests https://theclarice.umd.edu/venues/grand-pavilion
+
 
 ### Wolly Mammoth
   * https://www.woollymammoth.net/
