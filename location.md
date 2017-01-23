@@ -59,6 +59,7 @@
 
 ### Wolly Mammoth
   * https://www.woollymammoth.net/
+  * Main auditorium seats up to 265, they also have classroom and rehearsal space
 
 ### Arena Stage
   * http://www.arenastage.org/
