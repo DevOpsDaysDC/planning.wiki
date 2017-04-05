@@ -14,3 +14,7 @@ http://www.omalleyspub.com/
 
 http://www.ritzcarlton.com/en/hotels/washington-dc/tysons-corner/dining/entyse
 - Fancy, has a fireplace
+
+https://earls.ca/locations/tysons-corner
+- At mall, easy parking
+- Looks nice, potentially outdoor seating, too (which might be a con in July)
